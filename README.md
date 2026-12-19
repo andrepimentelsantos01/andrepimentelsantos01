@@ -1,126 +1,69 @@
-<div align="justify">
-
-<p>
-  <strong>Olá, eu sou André 👋</strong>
-</p>
-
-<p>
-  Atuo entre <strong>Business Intelligence, análise de dados, programação e inteligência artificial</strong> usando Python, SQL, JavaScript e APIs para construir produtos de dados.
-</p>
-
+<div align="center">
+  <img src="assets/github-banner.png" alt="André Pimentel Santos — Data Analyst e Data Products. Estação de trabalho em pixel art." width="100%" />
 </div>
 
----
+## Sobre mim
 
-📌 Projetos em destaque
+Atuo como **analista de dados em tesouraria bancária**, desenvolvendo soluções que conectam análise de dados, engenharia de software, automação e inteligência financeira.
 
-<table>
-  <tr>
-    <td>
-      <h3>🔎 Engine Doc Power BI</h3>
-      <p>
-        Ferramenta open source em Python para geração automática de documentação técnica de projetos Power BI no formato PBIP.
-      </p>
-      <p>
-        Analisa a arquitetura do projeto e gera um raio-X com tabelas, medidas DAX, colunas calculadas, relacionamentos, dependências, fontes e outros metadados do modelo. Também possui uma camada opcional de IA via NVIDIA NIM para revisar o resultado e sugerir melhorias de modelagem, organização e performance.
-      </p>
-      <p>
-        🔗 <a href="https://github.com/andrepimentelsantos01/engine_doc_power_bi" target="_blank">Acessar repositório</a>
-      </p>
-    </td>
-  </tr>
-<tr>
-  <td>
-    <h3>🎲 PyCarlo - Monte Carlo para Fluxo de Caixa</h3>
-    <p>
-      Biblioteca open source em Python para simulações de Monte Carlo aplicadas à análise de risco financeiro e projeções de fluxo de caixa.
-    </p>
-    <p>
-      Utiliza bootstrap de históricos de previsão e realização para gerar cenários probabilísticos, preservando movimentos conhecidos e simulando incertezas sobre valores projetados. Calcula probabilidades de déficit de caixa, percentis de liquidez, necessidade de reserva financeira e períodos de maior exposição ao risco.
-    </p>
-    <p>
-      Desenvolvida com NumPy, SciPy, Pandas e Matplotlib, possui API Python, CLI, exportação de resultados em JSON e Parquet e geração de gráficos para análise financeira. Sua arquitetura independente permite integração com pipelines de dados existentes.
-    </p>
-    <p>
-      🔗 <a href="https://github.com/andrepimentelsantos01/pycarlo" target="_blank">Acessar repositório</a>
-    </p>
-  </td>
-</tr>
-  <tr>
-    <td>
-      <h3>⚒️ Plataforma para Execução de Pipelines de Dados</h3>
-      <p>
-        Plataforma local com frontend React/Vite e backend FastAPI para execução assistida de pipelines de dados. Permite upload, preview, processamento, warnings, auditoria, download dos resultados e visualização do código-fonte do pipeline para rastreabilidade técnica.
-      </p>
-      <p>
-        O projeto foi pensado para padronizar fluxos de tratamento e análise sem depender de notebooks ou scripts soltos, mantendo rastreabilidade por execução e evitando a persistência de dados, atuando apenas como motor de processamento.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>📊 Módulo de BI para sistemas corporativos</h3>
-      <p>
-        Interface de BI e Análise de Dados completa integrada a aplicação web (SaaS) e sistemas internos com KPIs, filtros globais e cruzados, gráficos, tabelas, drill-downs e automação via API. Atuei também no desenvolvimento da camada semântica no banco de dados para garantir uma arquitetura eficiente para lidar com milhões de registros.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>🎮 SQL Quest</h3>
-      <p>
-        Aplicação web open source com missões narrativas para praticar SQL em cenários de negócio.<br>
-        A aplicação executa queries reais em SQLite e transforma o aprendizado de SQL em uma jornada prática e interativa.
-      </p>
-      <p>
-        🔗 <a href="https://sqlquest-game.vercel.app/" target="_blank">Acessar projeto</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>🐍 Python Data Quest</h3>
-      <p>
-        Aplicação web com missões narrativas para praticar análise de dados em cenários de negócio.<br>
-        O jogador escreve códigos reais em Python usando Pandas e Seaborn para tratar dados, resolver problemas e criar visualizações.
-      </p>
-      <p>
-        🔗 <a href="https://pythondataquest.vercel.app/" target="_blank">Acessar projeto</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>🧾 Sistema para gestão de estúdios de tatuagem</h3>
-      <p>
-        Aplicação web desenvolvida para pequenos estúdios centralizarem clientes, orçamentos, agenda, atendimentos, vitrine e inventário em um único ambiente.
-      </p>
-      <p>
-        🔗 <a href="https://tatu.app.br/" target="_blank">Acessar projeto</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>🤖 AI/BI Dashboard com assistente de IA</h3>
-      <p>
-        Dashboard web com assistente de IA integrado para permitir que usuários interajam diretamente com os dados em linguagem natural.
-      </p>
-      <p>
-        🔗 <a href="https://dashboard-ia-bi-demo.vercel.app/" target="_blank">Acessar projeto</a>
-      </p>
-    </td>
-  </tr>
-</table>
+Meu foco é transformar problemas de negócio em produtos de dados confiáveis, rastreáveis e eficientes — da ingestão e modelagem à disponibilização dos resultados por APIs, aplicações e interfaces analíticas.
+
+```text
+> domain      : Treasury & Financial Analytics
+> focus       : Data Products & Automation
+> engineering : Modeling, Pipelines & APIs
+> applied_ai  : AI-assisted Data Solutions
+```
+
+## Stack técnica
+
+![Python](https://img.shields.io/badge/Python-161F2E?style=flat-square&logo=python&logoColor=58A6FF)
+![SQL](https://img.shields.io/badge/SQL-161F2E?style=flat-square&logo=postgresql&logoColor=58A6FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-161F2E?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![FastAPI](https://img.shields.io/badge/FastAPI-161F2E?style=flat-square&logo=fastapi&logoColor=3FB950)
+![React](https://img.shields.io/badge/React-161F2E?style=flat-square&logo=react&logoColor=58A6FF)
+![Power BI](https://img.shields.io/badge/Power%20BI-161F2E?style=flat-square&logo=powerbi&logoColor=F2C811)
+![Git](https://img.shields.io/badge/Git-161F2E?style=flat-square&logo=git&logoColor=F05032)
+
+## Projetos em destaque
+
+### Open source · Dados e finanças
+
+| Projeto | O que resolve | Acesso |
+| :--- | :--- | :--- |
+| **PyCarlo** | Simulações de Monte Carlo para risco de liquidez e fluxo de caixa, com cenários probabilísticos, percentis e reservas financeiras. API Python, CLI, JSON e Parquet. | [Repositório](https://github.com/andrepimentelsantos01/pycarlo) |
+| **Engine Doc Power BI** | Documentação automática de modelos PBIP, incluindo DAX, relacionamentos, dependências e fontes. Revisão opcional via IA (NVIDIA NIM). | [Repositório](https://github.com/andrepimentelsantos01/engine_doc_power_bi) |
+
+### Engenharia e produtos de dados
+
+| Projeto | O que resolve | Acesso |
+| :--- | :--- | :--- |
+| **Pipeline Execution Platform** | Motor local de processamento com React e FastAPI, upload, prévia, auditoria, rastreabilidade e exportação, sem persistência de dados. | Descrição técnica |
+| **Corporate BI Module** | BI integrado a sistemas corporativos, com filtros cruzados, KPIs, drill-down, APIs e camada semântica para milhões de registros. | Descrição técnica |
+| **AI/BI Dashboard** | Interface analítica com assistente de IA para consultar dados em linguagem natural. | [Demo](https://dashboard-ia-bi-demo.vercel.app/) |
+| **Tatu** | Sistema de gestão para estúdios de tatuagem: clientes, agenda, orçamentos, atendimentos, vitrine e inventário. | [Aplicação](https://tatu.app.br/) |
+
+### Learning Lab · Aprendizado interativo
+
+| Projeto | O que resolve | Acesso |
+| :--- | :--- | :--- |
+| **SQL Quest** | Missões narrativas de negócio com execução real de consultas em SQLite. | [Aplicação](https://sqlquest-game.vercel.app/) |
+| **Python Data Quest** | Desafios de análise de dados com código Python, Pandas e Seaborn. | [Aplicação](https://pythondataquest.vercel.app/) |
+
+## Princípios de desenvolvimento
+
+- Rastreabilidade e qualidade dos dados.
+- Separação de responsabilidades e arquitetura sustentável.
+- Performance, automação e experiência do usuário.
+- Inteligência artificial aplicada a problemas concretos.
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-André%20Pimentel%20Santos-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/andrepimentelsantos01)
+[![Email](https://img.shields.io/badge/E--mail-161F2E?style=flat-square&logo=gmail&logoColor=E6EDF3)](mailto:andrepimentelsantos01@gmail.com)
 
 ---
 
-🌎 Onde me encontrar
-
-<p>
-  <a href="https://linkedin.com/in/andrepimentelsantos01" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-André%20Pimentel%20Santos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
-
-📧 **E-mail:** andrepimentelsantos01@gmail.com
+<div align="center">
+  <sub>BUILD. ANALYZE. AUTOMATE.</sub>
+</div>
