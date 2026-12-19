@@ -50,13 +50,6 @@ Meu foco é transformar problemas de negócio em produtos de dados confiáveis, 
 | **SQL Quest** | Missões narrativas de negócio com execução real de consultas em SQLite. | [Aplicação](https://sqlquest-game.vercel.app/) |
 | **Python Data Quest** | Desafios de análise de dados com código Python, Pandas e Seaborn. | [Aplicação](https://pythondataquest.vercel.app/) |
 
-## Princípios de desenvolvimento
-
-- Rastreabilidade e qualidade dos dados.
-- Separação de responsabilidades e arquitetura sustentável.
-- Performance, automação e experiência do usuário.
-- Inteligência artificial aplicada a problemas concretos.
-
 ## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-André%20Pimentel%20Santos-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/andrepimentelsantos01)
