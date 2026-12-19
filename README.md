@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/github-banner.png" alt="André Pimentel Santos — Data Analyst e Data Products. Estação de trabalho em pixel art." width="100%" />
+  <img src="github-banner.png" alt="André Pimentel Santos — Data Analyst e Data Products. Estação de trabalho em pixel art." width="100%" />
 </div>
 
 ## Sobre mim
