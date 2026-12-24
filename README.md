@@ -1,21 +1,24 @@
 <div align="center">
-  <img src="github-banner.png" alt="André Pimentel Santos | Data Analyst & Data Products" width="100%" />
+  <img src="github-banner.png" alt="André Pimentel Santos | Data Analyst & Data Product Developer" width="100%" />
 </div>
 
 ## Sobre mim
 
-Atuo como **analista de dados em tesouraria bancária** e desenvolvo soluções que conectam análise de dados, engenharia de software e inteligência financeira.
+Atuo como **Analista e Desenvolvedor de Produtos de Dados** com foco em Analytics, Engenharia de Dados e desenvolvimento de software.
 
-Gosto de entender como os dados são gerados e transformados até se tornarem informações úteis para o negócio.
+Meu trabalho consiste em transformar problemas de negócio em análises, automações, integrações e aplicações que simplificam processos e tornam informações mais acessíveis.
 
-Meu foco está na construção de produtos de dados confiáveis e rastreáveis. Trabalho desde a ingestão e modelagem dos dados até sua disponibilização por meio de APIs e aplicações analíticas.
+Gosto de entender como os dados nascem e como são transformados até se tornarem soluções confiáveis e úteis para o negócio.
 
-Atualmente curso Bacharelado em Engenharia de Software e também desenvolvo projetos independentes para explorar tecnologias e compartilhar soluções que possam facilitar o dia a dia de outros profissionais.
+Atualmente atuo na área de tesouraria bancária. Minha experiência e meus interesses vão além do mercado financeiro e envolvem a construção de soluções de dados aplicáveis a diferentes contextos de negócio.
+
+Curso Bacharelado em Engenharia de Software e desenvolvo projetos independentes como forma de aprofundar conhecimentos técnicos, experimentar tecnologias e compartilhar soluções com outros profissionais.
 
 ```text
-> domain      : Treasury & Financial Analytics
-> focus       : Data Products & Automation
+> focus       : Analytics & Data Engineering
+> products    : Data Products & Automation
 > engineering : Data Modeling, Pipelines & APIs
+> development : Software & System Integration
 > applied_ai  : AI-assisted Data Solutions
 ```
 
@@ -33,21 +36,31 @@ Atualmente curso Bacharelado em Engenharia de Software e também desenvolvo proj
 
 ## Projetos em destaque
 
-### Dados e mercado financeiro
+### Data Products & Engineering
 
 | Projeto | O que resolve | Acesso |
 | :--- | :--- | :--- |
 | **Funding Radar** | API pública de inteligência de mercado para tesouraria bancária. Estrutura ofertas observadas de CDB nas plataformas Ágora, BTG, Inter e XP com foco em qualidade e rastreabilidade dos dados. Desenvolvida com Python, FastAPI e PostgreSQL. | [API pública](https://funding-radar-to2n.onrender.com) |
-| **PyCarlo** | Simulações de Monte Carlo aplicadas ao risco de liquidez e fluxo de caixa. Permite analisar cenários probabilísticos e dimensionar reservas financeiras. Disponibiliza API Python e CLI com suporte a JSON e Parquet. | [Repositório](https://github.com/andrepimentelsantos01/pycarlo) |
+| **Pipeline Execution Platform** | Plataforma local de processamento de dados construída com React e FastAPI. Permite importar, visualizar, processar e exportar informações com auditoria e rastreabilidade sem persistência de dados. | Descrição técnica |
+| **Engine Doc Power BI** | Ferramenta Open Source para documentação automática de projetos Power BI. Analisa modelos semânticos e mapeia medidas DAX, relacionamentos, fontes e dependências. Conta com revisão opcional via IA (NVIDIA NIM). | [Repositório](https://github.com/andrepimentelsantos01/engine_doc_power_bi) |
 
-### Engenharia e produtos de dados
+### Analytics & Business Intelligence
 
 | Projeto | O que resolve | Acesso |
 | :--- | :--- | :--- |
-| **Engine Doc Power BI** | Ferramenta Open Source para documentação automática de projetos Power BI. Analisa modelos semânticos e mapeia medidas DAX, relacionamentos, fontes e dependências. Conta com revisão opcional via IA (NVIDIA NIM). | [Repositório](https://github.com/andrepimentelsantos01/engine_doc_power_bi) |
-| **Pipeline Execution Platform** | Plataforma local de processamento de dados construída com React e FastAPI. Permite importar, visualizar, processar e exportar informações com auditoria e rastreabilidade sem persistência de dados. | Descrição técnica |
 | **Corporate BI Module** | Módulo de Business Intelligence integrado a sistemas corporativos. Utiliza APIs e uma camada semântica para análises com filtros cruzados, KPIs e drill-down sobre milhões de registros. | Descrição técnica |
 | **AI/BI Dashboard** | Aplicação analítica com assistente de inteligência artificial para explorar dados e consultar informações em linguagem natural. | [Demo](https://dashboard-ia-bi-demo.vercel.app/) |
+
+### Applied Data Science
+
+| Projeto | O que resolve | Acesso |
+| :--- | :--- | :--- |
+| **PyCarlo** | Simulações de Monte Carlo aplicadas ao risco de liquidez e fluxo de caixa. Permite analisar cenários probabilísticos e dimensionar reservas financeiras. Disponibiliza API Python e CLI com suporte a JSON e Parquet. | [Repositório](https://github.com/andrepimentelsantos01/pycarlo) |
+
+### Software Development
+
+| Projeto | O que resolve | Acesso |
+| :--- | :--- | :--- |
 | **Tatu** | Sistema de gestão para profissionais e estúdios de tatuagem. Centraliza clientes, agendamentos, orçamentos, atendimentos, vitrine e inventário. | [Aplicação](https://tatu.app.br/) |
 
 ### Learning Lab · Aprendizado interativo
