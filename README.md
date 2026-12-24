@@ -40,15 +40,15 @@ Curso Bacharelado em Engenharia de Software e desenvolvo projetos independentes 
 
 | Projeto | O que resolve | Acesso |
 | :--- | :--- | :--- |
-| **Funding Radar** | API pública de inteligência de mercado para tesouraria bancária. Estrutura ofertas observadas de CDB nas plataformas Ágora, BTG, Inter e XP com foco em qualidade e rastreabilidade dos dados. Desenvolvida com Python, FastAPI e PostgreSQL. | [API pública](https://funding-radar-to2n.onrender.com) |
-| **Pipeline Execution Platform** | Plataforma local de processamento de dados construída com React e FastAPI. Permite importar, visualizar, processar e exportar informações com auditoria e rastreabilidade sem persistência de dados. | Descrição técnica |
+| **Funding Radar** | API pública de inteligência de mercado para tesouraria bancária. Estrutura ofertas observadas de CDB nas plataformas Ágora, BTG, Inter e XP com foco em qualidade e rastreabilidade dos dados. Desenvolvida com Python, FastAPI e PostgreSQL. | [API pública](https://funding-free-radar.vercel.app/) |
+| **Pipeline Execution Platform** | Plataforma local de processamento de dados construída com React e FastAPI. Permite importar, visualizar, processar e exportar informações com auditoria e rastreabilidade sem persistência de dados. | Projeto Privado |
 | **Engine Doc Power BI** | Ferramenta Open Source para documentação automática de projetos Power BI. Analisa modelos semânticos e mapeia medidas DAX, relacionamentos, fontes e dependências. Conta com revisão opcional via IA (NVIDIA NIM). | [Repositório](https://github.com/andrepimentelsantos01/engine_doc_power_bi) |
 
 ### Analytics & Business Intelligence
 
 | Projeto | O que resolve | Acesso |
 | :--- | :--- | :--- |
-| **Corporate BI Module** | Módulo de Business Intelligence integrado a sistemas corporativos. Utiliza APIs e uma camada semântica para análises com filtros cruzados, KPIs e drill-down sobre milhões de registros. | Descrição técnica |
+| **Corporate BI Module** | Módulo de Business Intelligence integrado a sistemas corporativos. Utiliza APIs e uma camada semântica para análises com filtros cruzados, KPIs e drill-down sobre milhões de registros. | Projeto Privado |
 | **AI/BI Dashboard** | Aplicação analítica com assistente de inteligência artificial para explorar dados e consultar informações em linguagem natural. | [Demo](https://dashboard-ia-bi-demo.vercel.app/) |
 
 ### Applied Data Science
